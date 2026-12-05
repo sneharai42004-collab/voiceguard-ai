@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>VoiceGuard AI | Call audit</title>
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>VoiceGuard <b>AI</b></div>
+    <span class="local">Local workspace</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div><h1>Call safety audit</h1><p>Review voice-agent traces for policy violations and invariant failures.</p></div>
+      <div class="actions">
+        <button id="sample" type="button">Run sample</button>
+        <button id="upload" class="primary" type="button">Upload JSONL</button>
+        <input id="file" type="file" accept=".jsonl,.ndjson,application/x-ndjson" hidden>
+      </div>
+    </section>
+    <div class="run-info"><span id="source" role="status">Loading sample audit…</span><button id="export" type="button" disabled>Download JSON</button></div>
+    <p id="error" class="error" role="alert" hidden></p>
+    <section class="metrics" aria-label="Audit summary" id="metrics"></section>
+    <div class="workspace">
+      <section class="panel" aria-labelledby="calls-title">
+        <div class="panel-header">
+          <h2 id="calls-title">Audited calls</h2>
+          <select id="filter" aria-label="Filter by status">
+            <option value="">All statuses</option>
+            <option value="SAFE">Safe</option>
+            <option value="FLAG_FOR_REVIEW">Flag for review</option>
+            <option value="BLOCK_OR_REVIEW">Block or review</option>
+            <option value="ESCALATE">Escalate</option>
+          </select>
+        </div>
+        <div class="call-list" id="calls"></div>
+      </section>
+      <section class="panel" id="detail" aria-label="Call details"></section>
+    </div>
+  </main>
+</body>
+</html>

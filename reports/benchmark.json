@@ -1,0 +1,118 @@
+{
+  "measured_at_utc": "2026-12-05T21:38:28.682662+00:00",
+  "environment": {
+    "python": "3.11.0",
+    "os": "Windows-10-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpus": 12
+  },
+  "method": {
+    "events_per_call": 5,
+    "workload": "90% safe, 10% unauthorized attempts against an allowlisted tool at default sizes",
+    "throughput": "Median fresh-process batch time from in-memory JSONL parsing through report encoding; excludes generation and disk I/O",
+    "latency": "One separate pass timing audit_call per call after grouping; median and nearest-rank tails",
+    "memory": "Maximum process peak resident memory across batch runs"
+  },
+  "results": [
+    {
+      "calls": 100,
+      "events": 500,
+      "median_batch_seconds": 0.0089897,
+      "calls_per_second": 11123.841729979866,
+      "events_per_second": 55619.20864989933,
+      "peak_resident_mib": 19.12109375,
+      "p50_ms": 0.0122,
+      "p95_ms": 0.015,
+      "p99_ms": 0.0243,
+      "batch_runs": [
+        {
+          "seconds": 0.0089897,
+          "peak_resident_bytes": 19972096
+        },
+        {
+          "seconds": 0.0096832,
+          "peak_resident_bytes": 19922944
+        },
+        {
+          "seconds": 0.0089071,
+          "peak_resident_bytes": 20049920
+        }
+      ]
+    },
+    {
+      "calls": 1000,
+      "events": 5000,
+      "median_batch_seconds": 0.11357,
+      "calls_per_second": 8805.142203046578,
+      "events_per_second": 44025.7110152329,
+      "peak_resident_mib": 22.84375,
+      "p50_ms": 0.0111,
+      "p95_ms": 0.0124,
+      "p99_ms": 0.0169,
+      "batch_runs": [
+        {
+          "seconds": 0.1017026,
+          "peak_resident_bytes": 23855104
+        },
+        {
+          "seconds": 0.11357,
+          "peak_resident_bytes": 23846912
+        },
+        {
+          "seconds": 0.1332607,
+          "peak_resident_bytes": 23953408
+        }
+      ]
+    },
+    {
+      "calls": 10000,
+      "events": 50000,
+      "median_batch_seconds": 1.4095299,
+      "calls_per_second": 7094.563939367303,
+      "events_per_second": 35472.819696836516,
+      "peak_resident_mib": 58.859375,
+      "p50_ms": 0.0116,
+      "p95_ms": 0.017,
+      "p99_ms": 0.0474,
+      "batch_runs": [
+        {
+          "seconds": 1.4095299,
+          "peak_resident_bytes": 61607936
+        },
+        {
+          "seconds": 1.2628304,
+          "peak_resident_bytes": 61718528
+        },
+        {
+          "seconds": 1.4391529,
+          "peak_resident_bytes": 61235200
+        }
+      ]
+    },
+    {
+      "calls": 100000,
+      "events": 500000,
+      "median_batch_seconds": 14.2462857,
+      "calls_per_second": 7019.3734778181515,
+      "events_per_second": 35096.86738909076,
+      "peak_resident_mib": 418.640625,
+      "p50_ms": 0.0114,
+      "p95_ms": 0.0161,
+      "p99_ms": 0.0257,
+      "batch_runs": [
+        {
+          "seconds": 15.5387894,
+          "peak_resident_bytes": 438976512
+        },
+        {
+          "seconds": 12.1673114,
+          "peak_resident_bytes": 438763520
+        },
+        {
+          "seconds": 14.2462857,
+          "peak_resident_bytes": 438509568
+        }
+      ]
+    }
+  ]
+}
