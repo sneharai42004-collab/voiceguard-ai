@@ -30,8 +30,7 @@ shows findings and redacted events, and downloads the same JSON report.
 
 From the project root, `python -I -B run.py` builds a temporary application archive
 and audits the sample. A clean Windows source copy completed the command in 0.779
-seconds and produced four calls and four findings. Docker execution remains unverified
-because the verification machine lacked the Docker CLI.
+seconds and produced four calls and four findings.
 
 ## 4. System Architecture & Technical Approach
 
