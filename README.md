@@ -215,11 +215,3 @@ clinical classifier. The prompt-injection detector is heuristic. Tool authorizat
 be enforced by the actual tool gateway, not merely trusted from an untrusted transcript.
 Do not store real customer conversations in the sample repository. Use synthetic data.
 
-## Candidate checklist
-
-- [ ] Replace candidate, institution, roll number, repository URL in `SUBMISSION.md`.
-- [ ] Run the full test suite.
-- [ ] Inspect the generated report and add your own adversarial test cases.
-- [ ] Measure performance on your machine; record actual results, not estimates.
-- [ ] Review every policy and be prepared to explain false positives/negatives.
-- [ ] Commit the final state and record the exact commit SHA before the stated deadline.
