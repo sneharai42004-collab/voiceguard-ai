@@ -2,11 +2,11 @@
 
 | Submission detail | Value |
 | --- | --- |
-| Candidate | Koustubh Pande |
-| Institution | VIT Bhopal |
-| Roll identifier | Pending candidate confirmation |
-| GitHub repository | Pending repository URL |
-| Target commit | Pending final submission commit |
+| Candidate Name | Sneha Rai |
+| Institution | Vellore Institute of Technology Bhopal | 
+| Roll identifier | 23BAI10775 |
+| GitHub repository | https://github.com/sneharai42004-collab/voiceguard-ai |
+| Target commit | 612aee8e54a0f7e2a1932f77357972895ee745bd |
 
 ## 1. Problem Definition
 
